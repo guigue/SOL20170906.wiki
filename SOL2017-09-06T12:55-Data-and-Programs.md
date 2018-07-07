@@ -1,4 +1,4 @@
-# SOL2017-09-06T12:55 Data and Programs
+# Repository description
 
 This repository contains a sample of the data used to produce the paper **_The September 6, 2017 X9 super flare observed from submillimeter to Mid-IR_**, Giménez de Castro, C.G., Raulin,J.-P., Valle Sila, J.F., Simões, P.J.A, Kudaka, A.S. & Valio, A. (2018) submitted to _Space Weather_. 
 
